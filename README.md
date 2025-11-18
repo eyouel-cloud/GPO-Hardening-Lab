@@ -23,3 +23,5 @@ This lab demonstrates how to use Group Policy in Active Directory to enforce sec
 - `Scripts/Apply-GPO.ps1` – Creates and links a GPO called `Security-Baseline` to an OU.
 
 After running the script, edit the GPO in the Group Policy Management Console to configure detailed settings.
+## Author
+## Eyouel Melaku ## 
